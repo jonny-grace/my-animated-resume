@@ -1,5 +1,10 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
+:root {
+  /* your custom CSS variables */
+}
 :root {
   --background: #ffffff;
   --foreground: #171717;
